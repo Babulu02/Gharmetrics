@@ -1,0 +1,9 @@
+{
+  "name": "gharmetrics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GharMetrics — a linear regression house price predictor for India housing data, with a live client-side demo.",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  }
+}

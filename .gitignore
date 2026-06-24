@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated output
+model-training/evaluation_plot.png
+
+# OS / editor
+.DS_Store
+.vscode/
+*.swp
